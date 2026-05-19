@@ -1,0 +1,64 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Make Toe Spacing A Habit You Can Keep",
+            "heading_size": "hxxl"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "RESERVE YOUR DISCOUNT NOW",
+            "button_link_1": "https://get.kytteshoes.com/3",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        },
+        "text_WthYey": {
+          "type": "text",
+          "settings": {
+            "text": "The Only Shoes Built For Toe Spacing",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button",
+        "text_WthYey"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Kytte_HeroB_BlackWhite_BG_copy_Large_3900febe-046a-4d12-b2e9-0459ce5a1f6e.jpg",
+        "image_overlay_opacity": 50,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    }
+  },
+  "order": [
+    "image_banner"
+  ]
+}

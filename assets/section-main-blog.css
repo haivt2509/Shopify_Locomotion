@@ -1,0 +1,28 @@
+
+.blog-articles {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column layout */
+  grid-gap: 1rem;
+  justify-content: center; /* Center the cards horizontally */
+  align-items: center; /* Optional: Center-align items vertically (if needed) */
+}
+
+.blog-articles .card-wrapper {
+  width: 100%; /* Ensure cards maintain full width */
+  max-width: 600px; /* Optional: Set a maximum width for better aesthetics */
+  margin: 0 auto; /* Center the card wrapper */
+}
+
+@media screen and (min-width: 750px) {
+  .blog-articles {
+    grid-template-columns: 1fr; /* Maintain one card per row on larger screens */
+    column-gap: var(--grid-desktop-horizontal-spacing);
+    row-gap: var(--grid-desktop-vertical-spacing);
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .blog-articles {
+    grid-template-columns: 1fr; /* Ensure single-column layout for wide screens */
+  }
+}
